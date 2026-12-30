@@ -4,7 +4,7 @@ Code and data for the paper
 
 > T. S. Mann, A. Mittal, A. Gupta, P. Kaplesh and S. Dhalla,
 > "Offline Handwritten Signature Verification: A Survey of Methods and Evaluation Practice with a Cross-Dataset Benchmark,"
-> submitted to IEEE Transactions on Biometrics, Behavior, and Identity Science.
+
 
 The repository contains the values compiled from the literature for the meta-analysis (Section VI) and the code of the
 benchmark (Section VII). It produces the following tables and figures of the paper.
