@@ -1,0 +1,91 @@
+dataset,subset,method,year,type,refs,eer,threshold,source,primary
+GPDS,GPDS-150,Hu and Chen,2013,WD,10,7.66,not stated,White-box [Souza 2020],1
+GPDS,GPDS-160,Guerbai et al.,2015,WD,12,15.07,not stated,White-box [Souza 2020],1
+GPDS,GPDS-100,Serdouk et al.,2016,WD,16,12.52,not stated,White-box [Souza 2020],1
+GPDS,GPDS-160,Yilmaz and Yanikoglu,2016,WD,5,7.98,not stated,White-box [Souza 2020],0
+GPDS,GPDS-160,Yilmaz and Yanikoglu,2016,WD,12,6.97,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Soleimani et al.,2016,WD,10,20.94,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Kumar et al.,2012,WI,1,13.76,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Eskander et al.,2013,WI,1,17.82,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Dutta et al.,2016,WI,,11.21,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Hamadene and Chibani,2016,WI,5,18.42,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Hafemann et al. (ICPR),2016,WD,12,12.83,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Zois et al. (poset),2016,WD,5,5.48,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Serdouk et al. (HOT),2017,WD,10,9.3,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Hafemann et al. (fixed size),2018,WD,12,3.15,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Hafemann et al. (fine-tuned),2018,WD,12,0.41,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Yilmaz and Ozturk,2018,WD,12,0.88,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Zois et al. (sparse),2019,WD,12,0.7,not stated,White-box [Souza 2020],1
+GPDS,GPDS-300,Zois et al. (asymmetric),2019,WI,5,3.06,not stated,White-box [Souza 2020],1
+GPDS,GPDS-160,SigNet,2017,WD,5,3.23,user,SigNet-F [Hafemann 2017],0
+GPDS,GPDS-160,SigNet,2017,WD,12,2.63,user,SigNet-F [Hafemann 2017],1
+GPDS,GPDS-300,SigNet,2017,WD,5,3.92,user,SigNet-F [Hafemann 2017],0
+GPDS,GPDS-300,SigNet,2017,WD,12,3.15,user,SigNet-F [Hafemann 2017],1
+GPDS,GPDS-160,SigNet-F,2017,WD,5,2.41,user,SigNet-F [Hafemann 2017],0
+GPDS,GPDS-160,SigNet-F,2017,WD,12,1.72,user,SigNet-F [Hafemann 2017],1
+GPDS,GPDS-300,SigNet-F,2017,WD,5,2.42,user,SigNet-F [Hafemann 2017],0
+GPDS,GPDS-300,SigNet-F,2017,WD,12,1.69,user,SigNet-F [Hafemann 2017],1
+GPDS,GPDS-160,Souza et al. (2018),2018,WI,5,4.01,user,Souza 2018,0
+GPDS,GPDS-160,Souza et al. (2018),2018,WI,12,2.86,user,Souza 2018,1
+GPDS,GPDS-300,Souza et al. (2018),2018,WI,5,4.4,user,Souza 2018,0
+GPDS,GPDS-300,Souza et al. (2018),2018,WI,12,3.34,user,Souza 2018,1
+GPDS,GPDS-300,Souza et al.,2020,WI,12,3.47,user,White-box [Souza 2020],1
+GPDS,GPDS-300,Tsourounis et al. (2023),2023,WD,12,2.74,user,arXiv 2308.01136,1
+CEDAR,CEDAR,Kalera et al.,2004,WI,16,21.9,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Chen and Srihari,2006,WI,16,7.9,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Kumar et al.,2010,WI,1,11.81,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Kumar et al.,2012,WI,1,8.33,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Bharathi and Shekar,2013,WD,12,7.84,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Ganapathi and Nadarajan,2013,WD,14,6.01,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Shekar et al.,2013,WD,16,9.58,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Kumar and Puhan,2014,WI,16,6.02,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Guerbai et al.,2015,WI,4,8.7,not stated,White-box [Souza 2020],0
+CEDAR,CEDAR,Guerbai et al.,2015,WI,8,7.83,not stated,White-box [Souza 2020],0
+CEDAR,CEDAR,Guerbai et al.,2015,WI,12,5.6,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Dutta et al.,2016,WI,,0.0,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Hamadene and Chibani,2016,WI,5,2.11,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Okawa,2016,WD,16,1.6,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Serdouk et al.,2016,WD,16,3.52,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Zois et al. (poset),2016,WD,5,4.12,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Zois et al. (archetypes),2017,WD,5,2.07,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Hafemann et al. (fixed size),2018,WD,10,3.6,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Hafemann et al. (fine-tuned),2018,WD,10,2.33,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Okawa (KAZE),2018,WD,16,1.0,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Tsourounis et al.,2018,WD,5,2.82,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Zois et al.,2018,WD,5,2.3,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Zois et al. (sparse),2019,WD,10,0.79,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,Zois et al. (asymmetric),2019,WI,5,2.9,not stated,White-box [Souza 2020],1
+CEDAR,CEDAR,SigNet,2017,WD,4,5.87,not stated,SigNet-F [Hafemann 2017],0
+CEDAR,CEDAR,SigNet,2017,WD,8,5.03,not stated,SigNet-F [Hafemann 2017],0
+CEDAR,CEDAR,SigNet,2017,WD,12,4.76,not stated,SigNet-F [Hafemann 2017],1
+CEDAR,CEDAR,SigNet-F,2017,WD,4,5.92,not stated,SigNet-F [Hafemann 2017],0
+CEDAR,CEDAR,SigNet-F,2017,WD,8,4.77,not stated,SigNet-F [Hafemann 2017],0
+CEDAR,CEDAR,SigNet-F,2017,WD,12,4.63,not stated,SigNet-F [Hafemann 2017],1
+CEDAR,CEDAR,Souza et al.,2020,WI,12,3.32,user,White-box [Souza 2020],1
+CEDAR,CEDAR,Tsourounis et al. (2023),2023,WD,12,2.25,user,arXiv 2308.01136,1
+MCYT-75,MCYT-75,Fierrez-Aguilar et al.,2004,WD,10,9.28,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Alonso-Fernandez et al.,2007,WD,5,22.4,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Gilperez et al.,2008,WD,5,10.18,not stated,White-box [Souza 2020],0
+MCYT-75,MCYT-75,Gilperez et al.,2008,WD,10,6.44,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Wen et al.,2009,WD,5,15.02,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Vargas et al.,2011,WD,5,11.9,not stated,White-box [Souza 2020],0
+MCYT-75,MCYT-75,Vargas et al.,2011,WD,10,7.08,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Ooi et al.,2016,WD,5,13.86,not stated,White-box [Souza 2020],0
+MCYT-75,MCYT-75,Ooi et al.,2016,WD,10,9.87,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Soleimani et al.,2016,WD,5,13.44,not stated,White-box [Souza 2020],0
+MCYT-75,MCYT-75,Soleimani et al.,2016,WD,10,9.86,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Zois et al. (poset),2016,WD,5,6.02,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Serdouk et al. (HOT),2017,WD,10,18.15,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Zois et al. (archetypes),2017,WD,5,3.97,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Hafemann et al. (fixed size),2018,WD,10,3.64,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Hafemann et al. (fine-tuned),2018,WD,10,3.4,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Okawa (KAZE),2018,WD,10,6.4,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Zois et al.,2018,WD,5,3.52,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Zois et al. (sparse),2019,WD,10,1.37,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Zois et al. (asymmetric),2019,WI,5,3.5,not stated,White-box [Souza 2020],1
+MCYT-75,MCYT-75,SigNet,2017,WD,5,3.58,user,SigNet-F [Hafemann 2017],0
+MCYT-75,MCYT-75,SigNet,2017,WD,10,2.87,user,SigNet-F [Hafemann 2017],1
+MCYT-75,MCYT-75,SigNet-F,2017,WD,5,3.7,user,SigNet-F [Hafemann 2017],0
+MCYT-75,MCYT-75,SigNet-F,2017,WD,10,3.0,user,SigNet-F [Hafemann 2017],1
+MCYT-75,MCYT-75,Souza et al.,2020,WI,10,2.89,user,White-box [Souza 2020],1
+MCYT-75,MCYT-75,Tsourounis et al. (2023),2023,WD,10,3.29,user,arXiv 2308.01136,1

@@ -1,0 +1,17 @@
+dataset,baseline,test_set,writers,test_genuine,EERg,lo,hi,EERu
+BHSig260-Bengali,B1,as distributed,100,1000,13.73,11.77,16.24,11.53
+BHSig260-Bengali,B2,as distributed,100,1000,9.1,7.54,10.76,6.95
+BHSig260-Bengali,B3,as distributed,100,1000,19.96,17.55,22.47,12.79
+BHSig260-Bengali,B4,as distributed,100,1000,26.46,23.4,29.19,15.97
+BHSig260-Bengali,B1,de-duplicated,94,612,14.91,12.2,17.98,13.92
+BHSig260-Bengali,B2,de-duplicated,94,612,9.84,7.91,11.95,8.53
+BHSig260-Bengali,B3,de-duplicated,94,612,21.2,18.12,24.66,14.27
+BHSig260-Bengali,B4,de-duplicated,94,612,27.79,24.08,32.25,17.67
+BHSig260-Hindi,B1,as distributed,160,1600,13.09,11.6,14.79,9.79
+BHSig260-Hindi,B2,as distributed,160,1600,12.07,10.78,13.54,8.68
+BHSig260-Hindi,B3,as distributed,160,1600,21.64,19.55,23.49,15.2
+BHSig260-Hindi,B4,as distributed,160,1600,32.3,29.97,34.76,19.03
+BHSig260-Hindi,B1,de-duplicated,160,1589,13.1,11.6,14.81,9.8
+BHSig260-Hindi,B2,de-duplicated,160,1589,12.11,10.82,13.59,8.74
+BHSig260-Hindi,B3,de-duplicated,160,1589,21.73,19.6,23.58,15.27
+BHSig260-Hindi,B4,de-duplicated,160,1589,32.4,30.07,34.84,19.02

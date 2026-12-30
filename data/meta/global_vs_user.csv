@@ -1,0 +1,12 @@
+method,dataset,refs,eer_global,eer_user
+SigNet-F,GPDS-160,5,5.15,2.41
+SigNet-F,GPDS-160,12,3.61,1.72
+SigNet-F,GPDS-300,5,5.25,2.42
+SigNet-F,GPDS-300,12,3.74,1.69
+Souza 2018,GPDS-160,5,8.69,4.01
+Souza 2018,GPDS-160,12,7.01,2.86
+Souza 2018,GPDS-300,5,9.05,4.4
+Souza 2018,GPDS-300,12,7.96,3.34
+Souza 2018,PUC-PR,5,5.95,2.58
+Souza 2018,PUC-PR,15,5.13,1.7
+Souza 2018,PUC-PR,30,4.9,1.48

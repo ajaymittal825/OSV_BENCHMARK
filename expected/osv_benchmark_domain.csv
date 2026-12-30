@@ -1,0 +1,5 @@
+training,baseline,EERg,lo,hi,EERu
+in-domain (Hindi writers),B2,11.6,9.21,14.28,8.4
+in-domain (Hindi writers),B3,13.42,10.55,15.98,9.62
+cross-dataset (Bengali),B2,13.41,11.06,15.67,9.47
+cross-dataset (Bengali),B3,20.72,17.1,24.2,14.72
